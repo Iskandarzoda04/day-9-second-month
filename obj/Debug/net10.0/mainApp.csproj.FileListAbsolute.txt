@@ -1,0 +1,41 @@
+C:\Users\user\Desktop\day-9  second month\mainApp\bin\Debug\net10.0\mainApp.exe
+C:\Users\user\Desktop\day-9  second month\mainApp\bin\Debug\net10.0\mainApp.deps.json
+C:\Users\user\Desktop\day-9  second month\mainApp\bin\Debug\net10.0\mainApp.runtimeconfig.json
+C:\Users\user\Desktop\day-9  second month\mainApp\bin\Debug\net10.0\mainApp.dll
+C:\Users\user\Desktop\day-9  second month\mainApp\bin\Debug\net10.0\mainApp.pdb
+C:\Users\user\Desktop\day-9  second month\mainApp\bin\Debug\net10.0\Domain.dll
+C:\Users\user\Desktop\day-9  second month\mainApp\bin\Debug\net10.0\Infractucture.dll
+C:\Users\user\Desktop\day-9  second month\mainApp\bin\Debug\net10.0\Domain.pdb
+C:\Users\user\Desktop\day-9  second month\mainApp\bin\Debug\net10.0\Infractucture.pdb
+C:\Users\user\Desktop\day-9  second month\mainApp\obj\Debug\net10.0\mainApp.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\day-9  second month\mainApp\obj\Debug\net10.0\mainApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Desktop\day-9  second month\mainApp\obj\Debug\net10.0\mainApp.AssemblyInfoInputs.cache
+C:\Users\user\Desktop\day-9  second month\mainApp\obj\Debug\net10.0\mainApp.AssemblyInfo.cs
+C:\Users\user\Desktop\day-9  second month\mainApp\obj\Debug\net10.0\mainApp.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\day-9  second month\mainApp\obj\Debug\net10.0\mainApp.csproj.Up2Date
+C:\Users\user\Desktop\day-9  second month\mainApp\obj\Debug\net10.0\mainApp.dll
+C:\Users\user\Desktop\day-9  second month\mainApp\obj\Debug\net10.0\refint\mainApp.dll
+C:\Users\user\Desktop\day-9  second month\mainApp\obj\Debug\net10.0\mainApp.pdb
+C:\Users\user\Desktop\day-9  second month\mainApp\obj\Debug\net10.0\mainApp.genruntimeconfig.cache
+C:\Users\user\Desktop\day-9  second month\mainApp\obj\Debug\net10.0\ref\mainApp.dll
+C:\Users\user\Desktop\c#-second mounth\home task d.2\day-9  second month\mainApp\bin\Debug\net10.0\mainApp.exe
+C:\Users\user\Desktop\c#-second mounth\home task d.2\day-9  second month\mainApp\bin\Debug\net10.0\mainApp.deps.json
+C:\Users\user\Desktop\c#-second mounth\home task d.2\day-9  second month\mainApp\bin\Debug\net10.0\mainApp.runtimeconfig.json
+C:\Users\user\Desktop\c#-second mounth\home task d.2\day-9  second month\mainApp\bin\Debug\net10.0\mainApp.dll
+C:\Users\user\Desktop\c#-second mounth\home task d.2\day-9  second month\mainApp\bin\Debug\net10.0\mainApp.pdb
+C:\Users\user\Desktop\c#-second mounth\home task d.2\day-9  second month\mainApp\bin\Debug\net10.0\Domain.dll
+C:\Users\user\Desktop\c#-second mounth\home task d.2\day-9  second month\mainApp\bin\Debug\net10.0\Infractucture.dll
+C:\Users\user\Desktop\c#-second mounth\home task d.2\day-9  second month\mainApp\bin\Debug\net10.0\Domain.pdb
+C:\Users\user\Desktop\c#-second mounth\home task d.2\day-9  second month\mainApp\bin\Debug\net10.0\Infractucture.pdb
+C:\Users\user\Desktop\c#-second mounth\home task d.2\day-9  second month\mainApp\obj\Debug\net10.0\mainApp.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\c#-second mounth\home task d.2\day-9  second month\mainApp\obj\Debug\net10.0\mainApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Desktop\c#-second mounth\home task d.2\day-9  second month\mainApp\obj\Debug\net10.0\mainApp.AssemblyInfoInputs.cache
+C:\Users\user\Desktop\c#-second mounth\home task d.2\day-9  second month\mainApp\obj\Debug\net10.0\mainApp.AssemblyInfo.cs
+C:\Users\user\Desktop\c#-second mounth\home task d.2\day-9  second month\mainApp\obj\Debug\net10.0\mainApp.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\c#-second mounth\home task d.2\day-9  second month\mainApp\obj\Debug\net10.0\mainApp.sourcelink.json
+C:\Users\user\Desktop\c#-second mounth\home task d.2\day-9  second month\mainApp\obj\Debug\net10.0\mainApp.csproj.Up2Date
+C:\Users\user\Desktop\c#-second mounth\home task d.2\day-9  second month\mainApp\obj\Debug\net10.0\mainApp.dll
+C:\Users\user\Desktop\c#-second mounth\home task d.2\day-9  second month\mainApp\obj\Debug\net10.0\refint\mainApp.dll
+C:\Users\user\Desktop\c#-second mounth\home task d.2\day-9  second month\mainApp\obj\Debug\net10.0\mainApp.pdb
+C:\Users\user\Desktop\c#-second mounth\home task d.2\day-9  second month\mainApp\obj\Debug\net10.0\mainApp.genruntimeconfig.cache
+C:\Users\user\Desktop\c#-second mounth\home task d.2\day-9  second month\mainApp\obj\Debug\net10.0\ref\mainApp.dll
